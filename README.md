@@ -1,30 +1,45 @@
-### Hi, I'm Chaitanya Jonnadula 👋
+<!-- Banner -->
+<p align="center">
+  <img src="https://github.com/jonnadulachaitanya/jonnadulachaitanya/blob/main/cover.png?raw=true" alt="Chaitanya Jonnadula - DevOps Engineer & SRE" width="100%">
+</p>
 
-I'm a **DevOps & Site Reliability Engineer (SRE)** with ~5 years of experience automating cloud infrastructure, CI/CD pipelines, and containerized microservices on AWS.
+<!-- Name & Title -->
+<h1 align="center">Hi, I'm Chaitanya Jonnadula 👋</h1>
+<p align="center">
+  <b>DevOps Engineer & Site Reliability Engineer (SRE) | Cloud Infrastructure | CI/CD & Kubernetes (EKS)</b>
+</p>
 
-- ☁️ **Current Focus:** High-availability Kubernetes (EKS) operations, reusable Terraform modules, GitOps with Argo CD, and observability/AIOps practices
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://hub.docker.com/u/chaitanyaj293">
+    <img src="https://img.shields.io/badge/Docker%20Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub">
+  </a>
+  <a href="mailto:chaitanyajonnadula98@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
+
+---
+
+## 💼 About Me
+- 🎯 **~5 years of IT experience** automating AWS cloud infrastructure, CI/CD pipelines, and containerized microservices.
+- ☸️ Experienced with **Docker** (multi-stage builds), **Amazon EKS**, and **Helm** for zero-downtime rolling deployments and clean rollbacks.
+- 🏗️ Built reusable **Terraform** modules with **S3 & DynamoDB** remote state locking to standardize environment provisioning across `dev`, `qa`, and `prod`.
+- ⚙️ Designed **Jenkins** pipelines integrating **Maven**, **SonarQube**, and **Nexus** for automated code quality gates and artifact management.
+- 📊 Focused on high availability and observability using **Prometheus**, **Grafana**, **CloudWatch**, and **ELK Stack**.
 - 🎓 **Certifications:** AWS Certified Cloud Practitioner (CLF-C02) · Microsoft Certified: Azure Fundamentals (AZ-900)
-- 🐳 **Container Registry:** [Docker Hub (`chaitanyaj293`)](https://hub.docker.com/u/chaitanyaj293)
-- 📫 **Reach me:** chaitanyajonnadula98@gmail.com
 
 ---
 
-### Core Tech Stack
+## 🛠️ Tech Stack & Tools
 
-| Domain | Tools & Technologies |
-| :--- | :--- |
-| **Cloud & IaC** | AWS (EC2, VPC, EKS, ECR, ALB, ASG, IAM, S3, RDS, Route 53, CloudWatch), Terraform (Modules, Workspaces, S3 + DynamoDB Locking), Ansible |
-| **Containers & Orchestration** | Docker (Multi-stage Alpine/Temurin builds), Kubernetes (EKS), Helm, HPA, RBAC |
-| **CI/CD & Code Quality** | Jenkins (Declarative Pipelines & Shared Libraries), Argo CD, Git/GitHub, Maven, SonarQube, Nexus |
-| **Observability & SRE** | Prometheus, Grafana, ELK Stack, CloudWatch, Incident Response, RCA, ServiceNow |
-| **OS & Scripting** | Linux (Amazon Linux, RHEL, Ubuntu), Bash/Shell Scripting, Python |
-
----
-
-### Featured Hands-On Repositories
-
-- **[`expense-infra`](https://github.com/jonnadulachaitanya/expense-infra)** & **[`expense-infra-dev`](https://github.com/jonnadulachaitanya/expense-infra-dev)** — Modular Terraform (HCL) infrastructure provisioning AWS cloud networking, compute, and environment configurations for the multi-tier expense application.
-- **[`helm-expense`](https://github.com/jonnadulachaitanya/helm-expense)** — Reusable Kubernetes Helm charts for deploying, configuring, and scaling the containerized expense microservices with clean rollouts and rollbacks.
-- **[`jenkins-shared-library`](https://github.com/jonnadulachaitanya/jenkins-shared-library)** — Reusable Groovy shared library for Jenkins pipelines to standardize build, code quality, Docker image packaging, and deployment stages across microservices.
-- **[`terraform`](https://github.com/jonnadulachaitanya/terraform)** — Hands-on Terraform modules, remote state management (S3 & DynamoDB locking), and AWS resource provisioning templates.
-- **[`ansible`](https://github.com/jonnadulachaitanya/ansible)** — Configuration management playbooks and roles for automating Linux server setup and application deployment tasks.
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Git](
