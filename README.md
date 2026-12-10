@@ -15,7 +15,7 @@ I'm a **DevOps & Site Reliability Engineer (SRE)** with ~5 years of experience a
 | :--- | :--- |
 | **Cloud & IaC** | AWS (EC2, VPC, EKS, ECR, ALB, ASG, IAM, S3, RDS, Route 53, CloudWatch), Terraform (Modules, Workspaces, S3 + DynamoDB Locking), Ansible |
 | **Containers & Orchestration** | Docker (Multi-stage Alpine/Temurin builds), Kubernetes (EKS), Helm, HPA, RBAC |
-| **CI/CD & Code Quality** | Jenkins (Declarative Pipelines), Argo CD, Git/GitHub, Maven, SonarQube, Nexus |
+| **CI/CD & Code Quality** | Jenkins (Declarative Pipelines & Shared Libraries), Argo CD, Git/GitHub, Maven, SonarQube, Nexus |
 | **Observability & SRE** | Prometheus, Grafana, ELK Stack, CloudWatch, Incident Response, RCA, ServiceNow |
 | **OS & Scripting** | Linux (Amazon Linux, RHEL, Ubuntu), Bash/Shell Scripting, Python |
 
@@ -23,7 +23,8 @@ I'm a **DevOps & Site Reliability Engineer (SRE)** with ~5 years of experience a
 
 ### Featured Hands-On Repositories
 
-- **[`aws-terraform-eks-platform`](https://github.com/jonnadulachaitanya/aws-terraform-eks-platform)** — Modular Terraform setup provisioning VPC, subnets, ALB, RDS, and EKS with S3/DynamoDB remote state locking and workspace separation (`dev`/`qa`/`prod`).
-- **[`jenkins-eks-cicd-pipeline`](https://github.com/jonnadulachaitanya/jenkins-eks-cicd-pipeline)** — End-to-end Jenkinsfile for a Java microservice integrating Maven, SonarQube quality gates, Nexus artifact storage, multi-stage Docker builds, and Helm deployment to EKS.
-- **[`expense-docker`](https://github.com/jonnadulachaitanya/expense-docker)** — Multi-container Dockerized expense-tracking application orchestrated with Docker Compose, custom networking, and persistent volumes.
-- **[`eks-observability-stack`](https://github.com/jonnadulachaitanya/eks-observability-stack)** — Production monitoring and logging setup for Kubernetes using Prometheus, Grafana dashboards, and ELK Stack with alerting rules.
+- **[`expense-infra`](https://github.com/jonnadulachaitanya/expense-infra)** & **[`expense-infra-dev`](https://github.com/jonnadulachaitanya/expense-infra-dev)** — Modular Terraform (HCL) infrastructure provisioning AWS cloud networking, compute, and environment configurations for the multi-tier expense application.
+- **[`helm-expense`](https://github.com/jonnadulachaitanya/helm-expense)** — Reusable Kubernetes Helm charts for deploying, configuring, and scaling the containerized expense microservices with clean rollouts and rollbacks.
+- **[`jenkins-shared-library`](https://github.com/jonnadulachaitanya/jenkins-shared-library)** — Reusable Groovy shared library for Jenkins pipelines to standardize build, code quality, Docker image packaging, and deployment stages across microservices.
+- **[`terraform`](https://github.com/jonnadulachaitanya/terraform)** — Hands-on Terraform modules, remote state management (S3 & DynamoDB locking), and AWS resource provisioning templates.
+- **[`ansible`](https://github.com/jonnadulachaitanya/ansible)** — Configuration management playbooks and roles for automating Linux server setup and application deployment tasks.
