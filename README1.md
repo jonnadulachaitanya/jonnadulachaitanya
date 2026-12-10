@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://github.com/jonnadulachaitanya/jonnadulachaitanya/blob/main/linkedintemplate1.png" alt="Chaitanya J - AWS DevOps Engineer" width="100%">
+  <img src="https://github.com/jonnadulachaitanya/jonnadulachaitanya/blob/main/cover.png" alt="Chaitanya J - AWS DevOps Engineer" width="100%">
 </p>
 
 <!-- Name & Title -->
@@ -21,17 +21,17 @@
 ---
 
 ## 🛠 Tech Stack
-**Cloud:** AWS (EC2, S3, VPC, RDS, ALB, WAF, ECS, EKS)  
-**IaC:** Terraform  
-**Containers:** Docker, Kubernetes  
-**CI/CD:** Jenkins, Git, SonarQube  
-**Monitoring:** Prometheus, Grafana  
+**Cloud:** AWS (EC2, S3, VPC, RDS, ALB, WAF, ECS, EKS)
+**IaC:** Terraform
+**Containers:** Docker, Kubernetes
+**CI/CD:** Jenkins, Git, SonarQube
+**Monitoring:** Prometheus, Grafana
 
 ---
 
 ## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaitanyajonnadula98@gmail.com)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaitanyajonnadula98@gmail.com)
 
 ---
 
@@ -50,8 +50,8 @@
 ---
 
 ## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=jonnadulachaitanya&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false)  
-![](https://nirzak-streak-stats.vercel.app/?user=jonnadulachaitanya&theme=highcontrast&hide_border=false)  
+![](https://github-readme-stats.vercel.app/api?username=jonnadulachaitanya&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false)
+![](https://nirzak-streak-stats.vercel.app/?user=jonnadulachaitanya&theme=highcontrast&hide_border=false)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=jonnadulachaitanya&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
