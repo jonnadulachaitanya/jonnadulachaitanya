@@ -14,7 +14,7 @@ AWS • Azure • Kubernetes • Terraform • CI/CD
 
 ## 🚀 About Me
 
-- 💼 DevOps Engineer with **3.5+ years of experience**
+- 💼 DevOps Engineer with **4+ years of experience**
 - ☁️ Experienced in AWS & Microsoft Azure
 - ⚙️ Building CI/CD pipelines using Jenkins & Azure DevOps
 - 🐳 Managing Kubernetes (EKS) workloads in production
